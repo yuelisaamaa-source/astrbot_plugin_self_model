@@ -1,0 +1,10 @@
+name: astrbot_plugin_self_model
+display_name: 自我模型
+desc: 给 bot 一份此刻的心境与自我描述：每日心境注入 + 每周 LLM 自述重写 + 好奇心轮换，让 TA 更像一个连续的自己。
+version: "1.1.0"
+author: 月璃
+repo: "https://github.com/yuelisaamaa-source/astrbot_plugin_self_model"
+tags:
+  - 人格
+  - 记忆
+  - 主动

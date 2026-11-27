@@ -1,0 +1,47 @@
+{
+  "inject_sessions": {
+    "type": "list",
+    "default": ["aiocqhttp:FriendMessage:你的QQ号"],
+    "description": "注入「此刻的我」的会话列表（only_owner 为 true 时生效）"
+  },
+  "only_owner": {
+    "type": "bool",
+    "default": true,
+    "description": "只在上面这些会话注入；关掉则所有会话都注入（群聊也会带上心境）"
+  },
+  "max_inject_chars": {
+    "type": "int",
+    "default": 720,
+    "description": "自述注入的最大字符数，超出截断（保留前面几节）"
+  },
+  "rewrite_weekday": {
+    "type": "int",
+    "default": 6,
+    "description": "每周几重写自述，0=周一…6=周日"
+  },
+  "rewrite_time": {
+    "type": "string",
+    "default": "23:40",
+    "description": "重写自述的时间 HH:MM"
+  },
+  "owner_id": {
+    "type": "string",
+    "default": "",
+    "description": "主人的用户 ID，用于从记忆库里筛「TA 的记忆」（对应记忆 metadata 里的 owner_user_id 字段）"
+  },
+  "provider_id": {
+    "type": "string",
+    "default": "deepseek",
+    "description": "重写自述/好奇心用的 Provider ID（AstrBot WebUI 里配置的那个）"
+  },
+  "provider_model": {
+    "type": "string",
+    "default": "deepseek-chat",
+    "description": "重写时调用的模型名"
+  },
+  "keep_previous": {
+    "type": "bool",
+    "default": true,
+    "description": "重写前把旧自述备份为 self_model.prev.md，翻车可回退"
+  }
+}
